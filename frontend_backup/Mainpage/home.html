@@ -1,0 +1,33 @@
+<html>
+    <head>
+        <title>Smart Shopping Companion</title>
+        <link rel="stylesheet" href="home.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="sidebar">
+                <h2> ShopGenie</h2>
+                <ul>
+                    <li><a href="../Mainpage/home.html" >Notebook</a></li>
+                    <li ><a href="../your_items/items.html">Your Items</a></li>
+                    <li><a href="../your_items/items.html">Need to buy</a></li>
+                    
+                </ul>
+            </div>
+            <div class="main">
+                <h1>Shopping Notebook</h1>
+                <div class="add-item">
+                    <input id="itemName" placeholder="What do you need?">
+                    <input id="quantity" type="number" placeholder="Quantity">
+                    <textarea id="notes" placeholder="Notes(Optional)"></textarea>
+                    <button onclick="addItem()">Add Item</button>
+                </div>
+              <h6>Today's List</h6>
+              <ul id="Shopping-List"></ul>
+            </div>
+        </div>
+    </body>
+    
+    
+    <script src="home.js"></script>
+</html>

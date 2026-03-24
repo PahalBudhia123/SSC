@@ -1,0 +1,9 @@
+"C:\Program Files\PostgreSQL\16\bin\psql" -U shopping_user -d shopping_db -p 5433
+This is the command to connect to databse using command-prompt
+API key : 
+AIzaSyC5Clz0LBXQi-vL0Ao-GPyoqJ7gq00gfI0
+AIzaSyB0PYsaMRdUMH504v1ML-hC5NeVfPNbCGc-new
+AIzaSyA1E4qsxFbGkLkejE8qacIyKwJt6_fQsHE-last used
+AIzaSyBl-f6vN5cezsgtqUk9BEuhpPhX6WOzEQk
+openRouter API key:••••••••••••••••
+password for superuser = Pahal@456

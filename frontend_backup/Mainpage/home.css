@@ -1,0 +1,86 @@
+body{
+    margin:0;
+    font-family:Poppins,sans-serif;
+    background: #f5f6fa;
+}
+
+.container{
+    display:flex;
+    height:100vh;
+}
+
+.sidebar{
+    width:220px;
+    background:#1f2937;
+    color:white;
+    padding: 20px;
+}
+
+.sidebar h2{
+    font-size:40px;
+    color:rgb(102, 230, 235);
+}
+
+.sidebar ul{
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li{
+    padding: 12px;
+    cursor:pointer;
+}
+
+.sidebar li:hover{
+    background-color: #374151;
+}
+
+.main{
+    flex:1;
+    padding:40px;
+}
+
+h6{
+    font-size: 20px;
+    
+}
+
+h1{
+    margin-bottom: 20px;
+}
+
+.add-item{
+display:flex;
+gap:50px;
+margin-bottom:20px;
+}
+
+.add-item input{
+padding:10px;
+border-radius:8px;
+border:1px solid #ccc;
+width:400px;
+
+}
+
+.add-item button{
+background:rgb(64, 139, 243);
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:8px;
+cursor:pointer;
+width:250px;
+}
+
+#Shopping-List li{
+background:white;
+padding:12px;
+margin-bottom:10px;
+border-radius:8px;
+box-shadow:0 4px 10px rgba(0,0,0,0.05);
+}
+ .sidebar a{
+    text-decoration: none;
+    color:white
+}

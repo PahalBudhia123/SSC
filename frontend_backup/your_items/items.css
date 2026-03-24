@@ -1,0 +1,64 @@
+body{
+    margin:0;
+    font-family:Poppins,sans-serif;
+    background:#f5f6fa
+}
+.container{
+    display: flex;
+    height:100vh;
+}
+
+.sidebar{
+    width:220px;
+    background:#1f2937;
+    color:white;
+    padding: 20px;
+}
+
+.sidebar ul{
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li{
+    padding: 12px;
+    cursor:pointer;
+}
+
+.sidebar li:hover{
+    background-color: #374151;
+}
+
+.main{
+    flex:1;
+    padding:40px;
+
+}
+
+.shopping-list{
+    margin-top:20px;
+}
+
+.heading{
+    font-size: 40px;
+    
+}
+.searchbar{
+    width:900px;
+    padding:15px;
+    border-radius: 8px;
+}
+.card{
+    background: #b9d5f3;
+    border:1px solid black;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+.card li{
+    padding-left:20px;
+    list-style-position:inside ;
+}
+.sidebar a{
+   text-decoration: none;
+   color:white; 
+}

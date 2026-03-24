@@ -1,0 +1,65 @@
+body{
+    margin:0;
+    font-family:Poppins,sans-serif;
+    background:#f5f6fa;
+    color:black;
+}
+.container{
+    display: flex;
+    height:100vh;
+}
+
+.sidebar{
+    width:220px;
+    background:#1f2937;
+    color:white;
+    padding: 20px;
+}
+
+.sidebar ul{
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li{
+    padding: 12px;
+    cursor:pointer;
+}
+
+.sidebar li:hover{
+    background-color: #374151;
+}
+
+.main{
+    flex:1;
+    padding:40px;
+
+}
+h1{
+    color:black;
+}
+
+.prediction-list{
+    margin-top:20px;
+}
+
+.card{
+    background: whitesmoke;
+    padding: 20px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    color:black;
+   
+}
+
+.card span{
+    font-size: 20px;
+}
+a{
+    text-decoration: none;
+    color:white
+}

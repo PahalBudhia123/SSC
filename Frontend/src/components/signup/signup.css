@@ -1,0 +1,140 @@
+/*
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+
+body {
+  height: 50vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f7cc60 0%, #737137 100%);
+  opacity: 0;
+  animation: fadeIn 0.5s ease-in-out forwards;
+}*/
+
+/* Container */
+.login-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  justify-items: center;
+  width: 90%;
+  max-width: 1000px;
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  overflow: hidden;
+  min-height: 300px; /* ensures it’s visible */
+  gap: 2rem;
+  padding: 2rem;
+}
+
+/* Login card */
+.login-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: white;
+  width: 350px;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Headings */
+.login-card h1, .login-card h2 {
+  text-align: center;
+  margin-bottom: 16px;
+}
+.login-card h1 {
+  color: #f7b40c;
+  font-size: 35px;
+  font-weight: 700;
+}
+.login-card h2 {
+  font-size: 25px;
+  font-weight: 500;
+}
+
+/* Form */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.login-form label {
+  font-size: 17px;
+  color: #010915;
+  font-weight: 400;
+}
+.login-form input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.2s ease;
+}
+.login-form input:focus {
+  border-color: #072858;
+  box-shadow: 0 0 0 3px rgba(19,7,245,0.1);
+}
+
+/* Submit button */
+.btn-submit {
+  background: #c3c2d2;
+  color: #fff;
+  border: none;
+  padding: 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  font-size: 17px;
+}
+.btn-submit:hover {
+  background-color: #908fa2;
+}
+
+/* Form footer */
+.form-footer {
+  display: flex;
+  justify-content: flex-end;
+}
+.forgot-password {
+  text-decoration: none;
+  font-size: 14px;
+  color: #072858;
+}
+
+/* Signup text */
+.signup-text {
+  text-align: center;
+  margin-top: 16px;
+  color: #4b505c;
+}
+.signup-text a {
+  text-decoration: none;
+  color: #072858;
+}
+
+/* Illustration */
+.illustration {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.illustration img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+/* Fade in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

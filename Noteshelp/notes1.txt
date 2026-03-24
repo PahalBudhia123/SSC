@@ -1,0 +1,9 @@
+What is pydantic model?
+Pydantic is a library that:
+
+✔ Validates incoming data
+✔ Converts JSON → Python objects
+✔ Guarantees correct types
+✔ Makes API payload handling easy
+
+A Pydantic model is just a class that defines what data you expect.
